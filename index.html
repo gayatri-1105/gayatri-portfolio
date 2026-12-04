@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gayatri Mane — MCA student, aspiring software and AI professional.">
+  <title>Gayatri Mane | E-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-glow glow-one"></div><div class="background-glow glow-two"></div>
+  <header class="header">
+    <a class="logo" href="#home">GM<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation"><i class="fa-solid fa-bars"></i></button>
+    <nav class="nav" id="nav">
+      <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#education">Education</a>
+      <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-sun"></i></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="pulse"></span> MCA STUDENT · ASPIRING AI PROFESSIONAL</p>
+        <h1>Hello, I'm<br><span class="gradient-text">Gayatri Mane.</span></h1>
+        <h2>I build ideas into <span id="typedText">digital experiences</span><span class="cursor">|</span></h2>
+        <p class="hero-description">A curious learner exploring software development, web technologies and artificial intelligence. I enjoy turning concepts into useful projects and learning something new every day.</p>
+        <div class="hero-actions"><a class="btn primary" href="#projects">Explore my work <i class="fa-solid fa-arrow-right"></i></a><a class="btn secondary" href="assets/resume/resume.pdf" download>Download resume <i class="fa-solid fa-download"></i></a></div>
+        <div class="social-links"><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a><a href="mailto:your.email@example.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="profile-card">
+          <div class="profile-image"><img src="assets/images/profile.jpg" alt="Add your profile photo here" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="image-placeholder"><i class="fa-solid fa-user"></i><small>Add your photo</small></span></div>
+          <div class="profile-card-text"><span class="status-dot"></span> Open to learning & opportunities</div>
+          <div class="floating-tag tag-ai"><i class="fa-solid fa-brain"></i> AI & Tech</div><div class="floating-tag tag-code"><i class="fa-solid fa-code"></i> Developer</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">GET TO KNOW ME</p><h2>About <span class="gradient-text">me</span></h2><p>A little introduction to my learning journey.</p></div>
+      <div class="about-grid">
+        <article class="glass-card about-main reveal"><div class="card-icon"><i class="fa-regular fa-user"></i></div><h3>Who am I?</h3><p>I am a postgraduate student pursuing Master of Computer Applications (MCA). I have a background in computer applications and an interest in web development, programming and AI. I am currently strengthening my fundamentals through coursework and hands-on projects.</p><p>My goal is to grow into a skilled technology professional by building practical solutions, collaborating with others and staying curious.</p></article>
+        <article class="glass-card fact-card reveal"><span class="fact-number">01</span><h3>Learn</h3><p>Building strong foundations in programming and technology.</p></article>
+        <article class="glass-card fact-card reveal"><span class="fact-number">02</span><h3>Create</h3><p>Practising concepts through projects and experiments.</p></article>
+        <article class="glass-card fact-card reveal"><span class="fact-number">03</span><h3>Grow</h3><p>Preparing for internships and future opportunities in IT.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading reveal"><p class="eyebrow">MY ACADEMIC JOURNEY</p><h2>Education</h2><p>My learning journey so far.</p></div>
+      <div class="education-grid">
+        <article class="glass-card education-card reveal"><span class="year">Currently pursuing</span><i class="fa-solid fa-graduation-cap"></i><h3>Master of Computer Applications (MCA)</h3><p>Currently pursuing</p><span class="education-status current">In progress</span></article>
+        <article class="glass-card education-card reveal"><span class="year">Completed 2026</span><i class="fa-solid fa-university"></i><h3>Bachelor of Computer Applications (BCA)</h3><p>Sanjay Ghodawat University</p><span class="education-status">Completed · CGPA 7.96</span></article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading reveal"><p class="eyebrow">WHAT I'M LEARNING</p><h2>My <span class="gradient-text">skills</span></h2><p>These levels are editable estimates. Update them to reflect your current confidence.</p></div>
+      <div class="skill-filters reveal"><button class="filter-btn active" data-filter="all">All</button><button class="filter-btn" data-filter="programming">Programming</button><button class="filter-btn" data-filter="web">Web</button><button class="filter-btn" data-filter="data">Data & AI</button></div>
+      <div class="skills-grid">
+        <div class="glass-card skill-card reveal" data-category="programming"><div class="skill-top"><span><i class="fa-brands fa-python"></i> Python</span><b>40%</b></div><div class="progress"><span style="width:40%"></span></div></div>
+        <div class="glass-card skill-card reveal" data-category="programming"><div class="skill-top"><span><i class="fa-brands fa-java"></i> Java</span><b>30%</b></div><div class="progress"><span style="width:30%"></span></div></div>
+        <div class="glass-card skill-card reveal" data-category="web"><div class="skill-top"><span><i class="fa-brands fa-html5"></i> HTML</span><b>60%</b></div><div class="progress"><span style="width:60%"></span></div></div>
+        <div class="glass-card skill-card reveal" data-category="web"><div class="skill-top"><span><i class="fa-brands fa-css3-alt"></i> CSS</span><b>50%</b></div><div class="progress"><span style="width:50%"></span></div></div>
+        <div class="glass-card skill-card reveal" data-category="web"><div class="skill-top"><span><i class="fa-brands fa-js"></i> JavaScript</span><b>25%</b></div><div class="progress"><span style="width:25%"></span></div></div>
+        <div class="glass-card skill-card reveal" data-category="programming"><div class="skill-top"><span><i class="fa-solid fa-database"></i> SQL</span><b>45%</b></div><div class="progress"><span style="width:45%"></span></div></div>
+        <div class="glass-card skill-card reveal" data-category="data"><div class="skill-top"><span><i class="fa-solid fa-brain"></i> AI fundamentals</span><b>35%</b></div><div class="progress"><span style="width:35%"></span></div></div>
+        <div class="glass-card skill-card reveal" data-category="data"><div class="skill-top"><span><i class="fa-solid fa-chart-column"></i> Tableau</span><b>30%</b></div><div class="progress"><span style="width:30%"></span></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">THINGS I'VE WORKED ON</p><h2>Featured <span class="gradient-text">projects</span></h2><p>A selection of projects and practice work.</p></div>
+      <div class="projects-grid">
+        <article class="glass-card project-card reveal"><div class="project-icon"><i class="fa-solid fa-calendar-check"></i></div><span class="project-type">Python · Flask · SQLite</span><h3>Attendly — Attendance Tracker</h3><p>A web-based attendance management project with student records, attendance marking, percentage calculation and monthly reports.</p><div class="tags"><span>Flask</span><span>SQLite</span><span>HTML/CSS</span></div><a class="text-link" href="#" aria-label="Add Attendly project link">Project details <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+        <article class="glass-card project-card reveal"><div class="project-icon"><i class="fa-solid fa-robot"></i></div><span class="project-type">JavaScript · Web</span><h3>AI Chatbot Assistant</h3><p>A beginner-friendly rule-based chatbot interface that responds to common questions using predefined responses.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="text-link" href="#" aria-label="Add chatbot project link">Project details <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+        <article class="glass-card project-card reveal"><div class="project-icon"><i class="fa-solid fa-calculator"></i></div><span class="project-type">Web development</span><h3>Calculator Application</h3><p>A simple calculator project created to practise interface design, event handling and basic JavaScript logic.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="text-link" href="#" aria-label="Add calculator project link">Project details <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+      </div>
+    </section>
+
+    <section class="section" id="certificates">
+      <div class="section-heading reveal"><p class="eyebrow">CONTINUOUS LEARNING</p><h2>Certificates & <span class="gradient-text">achievements</span></h2><p>Add your certificate images or PDFs in the certificates folder.</p></div>
+      <div class="certificate-grid"><article class="glass-card certificate-card reveal"><i class="fa-solid fa-award"></i><h3>Certificate title</h3><p>Issuing organisation · Year</p><span class="placeholder-note">Replace with your certificate details</span></article><article class="glass-card certificate-card reveal"><i class="fa-solid fa-video"></i><h3>Student Council — Videography</h3><p>Selected committee member</p><span class="placeholder-note">Add event or activity details</span></article></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading reveal"><p class="eyebrow">LET'S CONNECT</p><h2>Get in <span class="gradient-text">touch</span></h2><p>Have an opportunity, idea or project in mind? Feel free to reach out.</p></div>
+      <div class="contact-grid"><div class="glass-card contact-info reveal"><h3>Contact information</h3><p><i class="fa-regular fa-envelope"></i> <a href="mailto:your.email@example.com">your.email@example.com</a></p><p><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn profile</a></p><p><i class="fa-brands fa-github"></i> <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub profile</a></p></div>
+      <form class="glass-card contact-form reveal" id="contactForm"><label for="visitorName">Your name</label><input id="visitorName" type="text" placeholder="Enter your name" required><label for="visitorEmail">Your email</label><input id="visitorEmail" type="email" placeholder="Enter your email" required><label for="visitorMessage">Message</label><textarea id="visitorMessage" rows="4" placeholder="Write your message..." required></textarea><button class="btn primary" type="submit">Send message <i class="fa-regular fa-paper-plane"></i></button><small>The form opens your email app. Replace the sample email address in the code first.</small></form></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="logo" href="#home">GM<span>.</span></a><p>Designed and built by Gayatri Mane</p><p class="copyright">© <span id="year"></span> Gayatri Mane. All rights reserved.</p></footer>
+
+  <button class="chat-launcher" id="chatLauncher" aria-label="Open chatbot"><i class="fa-solid fa-comment-dots"></i></button>
+  <div class="chat-widget" id="chatWidget"><div class="chat-header"><div><strong>Portfolio assistant</strong><small>Here to help</small></div><button id="chatClose" aria-label="Close chatbot"><i class="fa-solid fa-xmark"></i></button></div><div class="chat-messages" id="chatMessages"><div class="bot-message">Hi! Ask me about Gayatri's education, skills or projects.</div></div><form id="chatForm" class="chat-input"><input id="chatInput" type="text" placeholder="Type a message..." autocomplete="off" required><button aria-label="Send message"><i class="fa-solid fa-paper-plane"></i></button></form></div>
+  <script src="script.js"></script>
+</body>
+</html>
